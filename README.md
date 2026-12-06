@@ -1,3 +1,6 @@
+# This repo was moved
+You can now find it at [Codeberg](https://codeberg.org/Defective/jChatLib).  
+This repo will be removed from GitHub soon.  
 # jChatLib
 
 jChatLib is a minimal Minecraft chat component **and** NBT parser library.  
